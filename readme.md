@@ -20,10 +20,3 @@ This end-to-end Data Analytics project analyzes credit card transaction behavior
 * **Temporal Concentration:** Fraud rates spike during late-night hours (**01:00–05:00**), where transaction volume is low but anomaly concentration peaks.
 * **Behavioral Separators:** Transactions exhibiting both high 1-hour velocity (`>= 3` transactions/hour) and spend exceeding `3x` the cardholder's historical median account for **[XX%]** of total fraud dollar loss.
 * **Cost-Optimal Thresholding:** Tuning the alert probability threshold from `0.50` to **[0.24]** reduces total expected fraud and review cost by **[XX%]** (saving an estimated **[$XX,XXX]** on the holdout sample) compared to an unmonitored baseline.
-
----
-
-## Tech Stack
-* **SQL (PostgreSQL / DuckDB):** Data cleaning, deduplication, fraud KPIs, and window-function feature engineering (`LAG`, rolling averages).
-* **Python (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`):** Exploratory data analysis, class-imbalance evaluation (Precision, Recall, F1, PR-AUC), and expected-cost threshold optimization.
-* **BI & Visualization (Power BI / Tableau):** Executive KPI tracking, threshold sensitivity simulation, and high-risk alert triage table.
